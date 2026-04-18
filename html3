@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Simple Page</title>
+</head>
+<body>
+
+<h1>Welcome</h1>
+
+<p>This is a simple webpage using HTML.</p>
+
+<a href="https://www.google.com">Visit Google</a>
+
+</body>
+</html>
